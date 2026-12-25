@@ -1,12 +1,19 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:xml/xml.dart';
 
 import '../main.dart';
 
-/// Fetches live Hyderabad headlines from Google News RSS feed.
-/// Falls back cleanly to curated [kArticles] when offline or on parse errors.
+/// Fetches live Hyderabad news:
+/// 1) First tries your daily GitHub `news.json` (edit anytime, no APK rebuild needed).
+/// 2) Falls back to Google News RSS for Hyderabad.
+/// 3) Falls back cleanly to curated [kArticles] when offline.
 class NewsRssService {
+  static const String _githubNewsJsonUrl =
+      'https://raw.githubusercontent.com/mdap1989-bot/hyderabad-news-24/main/news.json';
+
   static const String _hyderabadRssUrl =
       'https://news.google.com/rss/search?q=Hyderabad&hl=en-IN&gl=IN&ceid=IN:en';
 
@@ -15,6 +22,13 @@ class NewsRssService {
   }) async {
     final httpClient = client ?? http.Client();
     try {
+      // 1. Try daily edited GitHub news.json first
+      final jsonArticles = await _tryFetchGithubJson(httpClient);
+      if (jsonArticles != null && jsonArticles.isNotEmpty) {
+        return jsonArticles;
+      }
+
+      // 2. Fallback to live Google News RSS
       final response = await httpClient
           .get(Uri.parse(_hyderabadRssUrl))
           .timeout(const Duration(seconds: 8));
@@ -69,6 +83,49 @@ class NewsRssService {
       if (client == null) {
         httpClient.close();
       }
+    }
+  }
+
+  static Future<List<NewsArticle>?> _tryFetchGithubJson(
+    http.Client client,
+  ) async {
+    try {
+      final response = await client
+          .get(Uri.parse(_githubNewsJsonUrl))
+          .timeout(const Duration(seconds: 6));
+      if (response.statusCode != 200) return null;
+
+      final data = jsonDecode(response.body) as Map<String, dynamic>;
+      final rawList = data['articles'] as List<dynamic>?;
+      if (rawList == null || rawList.isEmpty) return null;
+
+      return rawList.map((entry) {
+        final map = entry as Map<String, dynamic>;
+        final category = (map['category'] ?? 'Sheher').toString();
+        final visual = _visualForCategory(category);
+        final paragraphs = (map['paragraphs'] as List<dynamic>?)
+                ?.map((p) => p.toString())
+                .toList() ??
+            [(map['title'] ?? '').toString()];
+
+        return NewsArticle(
+          id: (map['id'] as num?)?.toInt() ?? 0,
+          category: category,
+          isBreaking: map['isBreaking'] == true,
+          icon: visual.icon,
+          gradient: visual.gradient,
+          title: (map['title'] ?? '').toString(),
+          source: (map['source'] ?? 'HN24 Desk').toString(),
+          timeAgo: (map['timeAgo'] ?? 'Today').toString(),
+          readTime: (map['readTime'] ?? '2 min read').toString(),
+          paragraphs: paragraphs,
+          pullQuote: (map['pullQuote'] ??
+                  'Seedhi baat, no bakwas — Hyderabad News 24.')
+              .toString(),
+        );
+      }).toList();
+    } catch (_) {
+      return null;
     }
   }
 

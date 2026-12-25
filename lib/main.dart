@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 import 'services/morning_digest_service.dart';
 import 'services/news_rss_service.dart';
 
@@ -227,6 +228,16 @@ class _MainShellState extends State<MainShell> {
   bool _isLoadingFeed = false;
   final MorningDigestService _digestService = MorningDigestService();
 
+  static const String _whatsAppUrl = 'https://wa.me/919014270010?s=p';
+
+  Future<void> _openWhatsApp() async {
+    final uri = Uri.parse(_whatsAppUrl);
+    final launched = await launchUrl(uri, mode: LaunchMode.externalApplication);
+    if (!launched && mounted) {
+      _showMessage('WhatsApp open nahi ho saka. Link: $_whatsAppUrl');
+    }
+  }
+
   Future<void> _refreshFeed() async {
     setState(() => _isLoadingFeed = true);
     final fresh = await NewsRssService.fetchLatest();
@@ -433,8 +444,7 @@ class _MainShellState extends State<MainShell> {
                 ),
               ),
               FilledButton(
-                onPressed: () =>
-                    _showMessage('WhatsApp Channel: Hyderabad News 24'),
+                onPressed: _openWhatsApp,
                 style: FilledButton.styleFrom(
                   backgroundColor: const Color(0xFF25D366),
                   foregroundColor: Colors.white,
@@ -682,7 +692,7 @@ class _MainShellState extends State<MainShell> {
           leading: const Icon(Icons.chat_rounded, color: Color(0xFF25D366)),
           title: const Text('WhatsApp Channel'),
           trailing: const Text('Join →', style: TextStyle(color: Color(0xFF25D366), fontWeight: FontWeight.w700)),
-          onTap: () => _showMessage('WhatsApp Channel open ho raha hai...'),
+          onTap: _openWhatsApp,
         ),
         const Divider(height: 1),
         SwitchListTile(

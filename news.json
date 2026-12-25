@@ -1,0 +1,61 @@
+{
+  "updatedAt": "2026-12-25T07:00:00+05:30",
+  "articles": [
+    {
+      "id": 1,
+      "category": "Traffic",
+      "isBreaking": true,
+      "title": "Hyderabad Metro Phase 2: Old City aur Airport corridor par naya update",
+      "source": "HN24 Desk",
+      "timeAgo": "5 min ago",
+      "readTime": "3 min read",
+      "paragraphs": [
+        "Hyderabad ke rozana safar karne walon ke liye badi khabar: Metro Phase 2 ke naye routes par kaam tez ho gaya hai. Old City aur Shamshabad Airport connectivity se lakho commuters ka time bachega.",
+        "Peak hours mein Hitec City, Madhapur aur LB Nagar ke beech frequency badhane par bhi discussion chal raha hai."
+      ],
+      "pullQuote": "Roz subah 7 baje traffic alerts ke liye Hyderabad News 24 notifications on rakhein."
+    },
+    {
+      "id": 2,
+      "category": "Sheher",
+      "isBreaking": false,
+      "title": "Charminar & Old City Heritage Walk: Weekend special timings aur parking guide",
+      "source": "Sheher Bureau",
+      "timeAgo": "18 min ago",
+      "readTime": "2 min read",
+      "paragraphs": [
+        "Is weekend Charminar aur Laad Bazaar area mein visitors ke liye special pedestrian zone aur extra parking arrangements kiye gaye hain.",
+        "Morning 7 AM se 10 AM tak heritage photography aur Irani chai lovers ke liye sabse behtareen time rahega."
+      ],
+      "pullQuote": "Seedhi baat: Subah jaldi niklo, bheed aur traffic dono se bacho!"
+    },
+    {
+      "id": 3,
+      "category": "Taleem",
+      "isBreaking": false,
+      "title": "Telangana Students ke liye naye Tech Scholarships aur Coding Bootcamps ka ailaan",
+      "source": "Taleem Desk",
+      "timeAgo": "42 min ago",
+      "readTime": "4 min read",
+      "paragraphs": [
+        "Engineering aur degree students ke liye AI, Web Development aur Mobile App Design ke free workshops aur merit scholarships open ho chuke hain.",
+        "Interested students official portal par apne college ID aur basic documents ke saath apply kar sakte hain."
+      ],
+      "pullQuote": "Aaj ki skill hi kal ki career security hai — application deadline miss na karein."
+    },
+    {
+      "id": 4,
+      "category": "Khel",
+      "isBreaking": false,
+      "title": "Uppal Stadium Cricket Update: Local youth trials aur weekend match schedule",
+      "source": "Khel Desk",
+      "timeAgo": "1 hr ago",
+      "readTime": "2 min read",
+      "paragraphs": [
+        "Hyderabad ke young cricketers ke liye Uppal Stadium mein open selection camps aur practice sessions ka schedule release ho gaya hai.",
+        "Weekend par hone wale local league matches ke live scores aapko HN24 app mein milte rahenge."
+      ],
+      "pullQuote": "Hyderabad ka jazba, cricket ka junoon — ground par milte hain!"
+    }
+  ]
+}
