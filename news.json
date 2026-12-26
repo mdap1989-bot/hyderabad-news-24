@@ -1,61 +1,75 @@
 {
-  "updatedAt": "2026-12-25T07:00:00+05:30",
+  "updatedAt": "2026-12-26T07:00:00+05:30",
   "articles": [
     {
-      "id": 1,
+      "id": 10,
       "category": "Traffic",
       "isBreaking": true,
-      "title": "Hyderabad Metro Phase 2: Old City aur Airport corridor par naya update",
-      "source": "HN24 Desk",
-      "timeAgo": "5 min ago",
-      "readTime": "3 min read",
+      "title": "Moosapet–Anjaneya Nagar Traffic Diversions: 27 Dec tak in routes par rahega restriction",
+      "source": "Cyberabad Traffic",
+      "timeAgo": "Today • 7:00 AM",
+      "readTime": "2 min read",
       "paragraphs": [
-        "Hyderabad ke rozana safar karne walon ke liye badi khabar: Metro Phase 2 ke naye routes par kaam tez ho gaya hai. Old City aur Shamshabad Airport connectivity se lakho commuters ka time bachega.",
-        "Peak hours mein Hitec City, Madhapur aur LB Nagar ke beech frequency badhane par bhi discussion chal raha hai."
+        "Cyberabad Police ne Moosapet Junction se Anjaneya Nagar stretch par 24 se 27 December tak traffic diversions lagaye hain. Cyberabad Municipal Corporation (CMC) road encroachment demolition work ki wajah se yeh restriction jaari hai.",
+        "Hitec City, Madhapur, Khaithlapur aur Rainbow Vista se Moosapet jaane walon ko Rainbow Vista signal se IDL Lake aur Kukatpally Y-junction ki taraf divert kiya ja raha hai."
       ],
-      "pullQuote": "Roz subah 7 baje traffic alerts ke liye Hyderabad News 24 notifications on rakhein."
+      "pullQuote": "Ghar se nikalne se pehle alternate route plan kar lo, subah ka time bachega!"
     },
     {
-      "id": 2,
+      "id": 11,
       "category": "Sheher",
       "isBreaking": false,
-      "title": "Charminar & Old City Heritage Walk: Weekend special timings aur parking guide",
+      "title": "Hyderabad–Vijayawada NH-65 Six-Laning ko manzoori: Safar ab sirf 3 ghante mein!",
+      "source": "HN24 Desk",
+      "timeAgo": "Today • 7:00 AM",
+      "readTime": "3 min read",
+      "paragraphs": [
+        "Union Cabinet ne 226.3 km Hyderabad–Vijayawada NH-65 section ko six-lane banane ke liye ₹10,287 crore ke project ko approve kar diya hai.",
+        "Isse dono Telugu states ke beech travel time kareeb 4.5 ghante se ghatkar 3 ghante reh jayega. Dono taraf service roads aur 8 bade bridges bhi banenge."
+      ],
+      "pullQuote": "Hyderabad se Vijayawada jaane walon ke liye sabse bada highway upgrade!"
+    },
+    {
+      "id": 12,
+      "category": "Traffic",
+      "isBreaking": false,
+      "title": "Hyderabad Metro Phase-II: Agle 3 mahine mein kaam shuru karne ka push",
+      "source": "Metro Update",
+      "timeAgo": "Today • 7:00 AM",
+      "readTime": "3 min read",
+      "paragraphs": [
+        "CM A. Revanth Reddy ne bataya ki 122.9 km Hyderabad Metro Phase-II project (estimated cost ₹38,595 crore) ko agle 3 mahine mein aage badhane ke liye funding par kaam tez kar diya gaya hai.",
+        "Telangana government Power Finance Corporation (PFC) ke zariye financing options explore kar rahi hai taaki Old City aur Airport connectivity jaldi shuru ho sake."
+      ],
+      "pullQuote": "Metro Phase-II se IT corridor aur Old City dono ko traffic se badi raahat milegi."
+    },
+    {
+      "id": 13,
+      "category": "Sheher",
+      "isBreaking": false,
+      "title": "Deccan Pen Show Hyderabad mein shuru: Rare aur vintage pens ki khaas exhibition",
       "source": "Sheher Bureau",
-      "timeAgo": "18 min ago",
+      "timeAgo": "Today • 7:00 AM",
       "readTime": "2 min read",
       "paragraphs": [
-        "Is weekend Charminar aur Laad Bazaar area mein visitors ke liye special pedestrian zone aur extra parking arrangements kiye gaye hain.",
-        "Morning 7 AM se 10 AM tak heritage photography aur Irani chai lovers ke liye sabse behtareen time rahega."
+        "Stationery aur calligraphy lovers ke liye Deccan Pen Show Hyderabad mein open ho chuka hai, jahan rare, luxury aur vintage writing instruments showcase kiye ja rahe hain.",
+        "Weekend par family aur students ke liye ek interesting indoor hangout option hai."
       ],
-      "pullQuote": "Seedhi baat: Subah jaldi niklo, bheed aur traffic dono se bacho!"
+      "pullQuote": "Seedhi baat: Digital zamane mein vintage pen ka alag hi charm hai."
     },
     {
-      "id": 3,
-      "category": "Taleem",
-      "isBreaking": false,
-      "title": "Telangana Students ke liye naye Tech Scholarships aur Coding Bootcamps ka ailaan",
-      "source": "Taleem Desk",
-      "timeAgo": "42 min ago",
-      "readTime": "4 min read",
-      "paragraphs": [
-        "Engineering aur degree students ke liye AI, Web Development aur Mobile App Design ke free workshops aur merit scholarships open ho chuke hain.",
-        "Interested students official portal par apne college ID aur basic documents ke saath apply kar sakte hain."
-      ],
-      "pullQuote": "Aaj ki skill hi kal ki career security hai — application deadline miss na karein."
-    },
-    {
-      "id": 4,
+      "id": 14,
       "category": "Khel",
       "isBreaking": false,
-      "title": "Uppal Stadium Cricket Update: Local youth trials aur weekend match schedule",
+      "title": "Hyderabad ke SFR Snehit ne National Ranking Table Tennis mein jeeta Bronze medal",
       "source": "Khel Desk",
-      "timeAgo": "1 hr ago",
+      "timeAgo": "Today • 7:00 AM",
       "readTime": "2 min read",
       "paragraphs": [
-        "Hyderabad ke young cricketers ke liye Uppal Stadium mein open selection camps aur practice sessions ka schedule release ho gaya hai.",
-        "Weekend par hone wale local league matches ke live scores aapko HN24 app mein milte rahenge."
+        "Hyderabad ke star paddle player SFR Snehit ne national ranking table tennis tournament mein shandaar khel dikhate hue bronze medal apne naam kiya.",
+        "Local sports community aur fans ne unki is jeet par badhai di hai."
       ],
-      "pullQuote": "Hyderabad ka jazba, cricket ka junoon — ground par milte hain!"
+      "pullQuote": "Hyderabad ka talent har ground aur court par chamak raha hai!"
     }
   ]
 }
